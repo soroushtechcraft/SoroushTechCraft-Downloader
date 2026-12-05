@@ -1,5 +1,8 @@
 # SoroushTechCraft Downloader
 
+[![English](https://img.shields.io/badge/English-EN-1f6feb?style=for-the-badge)](README.md) [![فارسی](https://img.shields.io/badge/فارسی-FA-00a86b?style=for-the-badge)](README.fa.md) [![Русский](https://img.shields.io/badge/Русский-RU-dc3545?style=for-the-badge)](README.ru.md)
+
+
 A modular, open-source Telegram bot for downloading **publicly accessible media** from supported platforms, built with Python and yt-dlp.
 
 > This is an independent project. It is not affiliated with Instagram, TikTok, YouTube, LinkedIn, Pinterest, SoundCloud, Likee, or Aparat.
