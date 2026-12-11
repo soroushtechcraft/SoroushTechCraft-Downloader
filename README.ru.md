@@ -1,6 +1,6 @@
 # SoroushTechCraft Downloader
 
-Модульный Telegram-бот с открытым исходным кодом для загрузки **общедоступных медиафайлов**, созданный на Python с использованием yt-dlp.
+Downloader — Telegram-бот для загрузки **общедоступных медиафайлов** с поддерживаемых платформ. Он написан на Python и использует yt-dlp для извлечения данных.
 
 > Это независимый проект. Он не связан официально с Instagram, TikTok, YouTube, LinkedIn, Pinterest, SoundCloud, Likee или Aparat.
 
